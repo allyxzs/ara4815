@@ -1,0 +1,10 @@
+name: ara4815
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fabrics & Fibres Planner — Local fabrics & fibres planner with goals, tasks, deadlines and on-device reminders (ARA 4815, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4815:
+    main: src/main.cr
